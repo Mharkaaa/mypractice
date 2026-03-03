@@ -1,6 +1,7 @@
 {
   "dependencies": {
-    "playwright": "^1.52.0"
+    "playwright": "^1.52.0",
+    "playwright-smart-reporter": "^1.0.8"
   },
   "devDependencies": {
     "@playwright/test": "^1.52.0",
